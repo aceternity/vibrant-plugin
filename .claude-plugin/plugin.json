@@ -1,12 +1,11 @@
 {
   "name": "vibrant-design",
   "displayName": "Vibrant Design",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "description": "Explore real websites, interfaces, animations and launch videos. Save your favorite details to a moodboard and use them to build an original website with Claude.",
   "icon": "./assets/logo.svg",
   "author": {
-    "name": "Aceternity Solutions Private Limited",
-    "email": "contact@vibrant.design",
+    "name": "Vibrant Design",
     "url": "https://vibrant.design"
   },
   "homepage": "https://vibrant.design",
