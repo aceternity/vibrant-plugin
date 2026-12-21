@@ -1,13 +1,19 @@
 {
   "name": "vibrant-design",
   "displayName": "Vibrant Design",
-  "version": "1.1.0",
-  "description": "Design inspiration and references while you build: the latest, trending and weekly-picked websites, sections, motion and launch videos from vibrant.design, and pick-then-build flows that turn the design you choose into your landing page or section via its DESIGN.md and build notes.",
+  "version": "1.1.1",
+  "description": "Explore real websites, interfaces, animations and launch videos. Save your favorite details to a moodboard and use them to build an original website with Claude.",
+  "icon": "./assets/logo.svg",
   "author": {
-    "name": "Vibrant Design",
+    "name": "Aceternity Solutions Private Limited",
+    "email": "contact@vibrant.design",
     "url": "https://vibrant.design"
   },
-  "homepage": "https://vibrant.design/dashboard/agents",
+  "homepage": "https://vibrant.design",
+  "documentationUrl": "https://github.com/aceternity/vibrant-plugin/tree/claude-directory#readme",
+  "supportUrl": "https://vibrant.design/support",
+  "privacyPolicyUrl": "https://vibrant.design/privacy",
+  "termsOfServiceUrl": "https://vibrant.design/terms",
   "repository": "https://github.com/aceternity/vibrant-plugin",
   "license": "MIT",
   "keywords": [

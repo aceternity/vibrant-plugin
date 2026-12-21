@@ -1,8 +1,8 @@
 # Vibrant Design
 
-Design inspiration and references, right where you build. Ask your agent what's new or trending in web design, for motion and interaction ideas (hover, scroll, drag, micro-interactions), launch videos or OG images, and it browses the curated vibrant.design gallery for you, shown as cards with the cover, the creator, a link to the design on vibrant.design and the live site.
+Vibrant Design is a collection of real websites, interfaces, animations and launch videos curated by Aceternity Solutions Private Limited. Ask your agent to find designs that fit your project. Each result links back to the original work.
 
-When you build a landing page or a section (hero, features, pricing, testimonials, CTA, footer), Vibrant suggests designs that fit your product and style. You pick one per section, and the agent builds it from that design's DESIGN.md and build notes, in your own stack and with your own copy.
+Like the typography on one site and the way a product demo scrolls on another? Save both to a moodboard and note what you like about each. Vibrant can turn those choices into a DESIGN.md file and build notes that your agent can use to create a page in your own codebase.
 
 This branch packages Vibrant for Claude. For other clients, see the [main branch](https://github.com/aceternity/vibrant-plugin/tree/main).
 
@@ -28,7 +28,13 @@ Connect once, then ask in plain words:
 | `implement-moodboard` | Installs a board's DESIGN.md, settles open conflicts with you, and builds page by page. |
 | `use-gallery-design` | Brings one gallery design's DESIGN.md and build notes into the repo. |
 
-Every design credits its creator and links back to the original. Browsing, inspiration and suggestions are free. DESIGN.md files, build notes and the design-direction build need a Vibrant plan; the agent always tells you the credit cost and asks before anything is charged. Plans: https://vibrant.design/pricing
+## What the connector can do in your account
+
+- Read your boards, notes, favorites, design analyses and credit balance.
+- Create, copy, rename and rearrange boards. Add, edit or remove cards, notes, groups and favorites. Save or reopen design decisions.
+- Delete a group and, with confirmation, its contents. Move a board to Recently deleted and restore it within 30 days. Permanently deleting a board requires its exact name and cannot be undone.
+- Change access to a board. With confirmation, publish it so anyone with the link can view it and signed-in users can copy it. Make it private again to stop sharing the original.
+- Spend Vibrant credits on design analysis, unlocking design references, extracting tokens and generating a design direction. These features require a [paid plan](https://vibrant.design/pricing). Browsing and design suggestions are free.
 
 The agent takes layout, rhythm, type, color and motion ideas from references. It never copies their text, logos or images, and never makes a 1:1 clone.
 
@@ -36,7 +42,7 @@ The agent takes layout, rhythm, type, color and motion ideas from references. It
 
 [Privacy policy](https://vibrant.design/privacy)
 
-The plugin connects to the Vibrant MCP server at `https://vibrant.design/mcp` and signs in with your Vibrant account (OAuth). It sends your search terms, brief, section choices and board edits to Vibrant, and reads designs, boards and DESIGN.md files back. It does not read or upload your code. The plugin stores nothing itself.
+Sign in to Vibrant with OAuth. The connector sends search terms, design briefs, reference choices and board edits to `https://vibrant.design/mcp`. Vibrant stores saved boards and edits in your account. AI features send relevant images and text through Vercel AI Gateway to the model provider for processing. You can revoke access in [Dashboard > Agents](https://vibrant.design/dashboard/agents).
 
 [Terms](https://vibrant.design/terms) · [Support](https://vibrant.design/support)
 

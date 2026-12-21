@@ -1,7 +1,8 @@
 {
   "name": "vibrant-design",
   "owner": {
-    "name": "Vibrant Design",
+    "name": "Aceternity Solutions Private Limited",
+    "email": "contact@vibrant.design",
     "url": "https://vibrant.design"
   },
   "metadata": {
@@ -11,7 +12,7 @@
     {
       "name": "vibrant-design",
       "source": "./",
-      "description": "Design inspiration and references while you build: latest, trending, motion and weekly picks from vibrant.design, plus pick-then-build flows for landing pages and sections."
+      "description": "Explore real websites, interfaces, animations and launch videos. Save your favorite details to a moodboard and use them to build an original website with Claude."
     }
   ]
 }
