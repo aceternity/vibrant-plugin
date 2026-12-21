@@ -4,7 +4,7 @@ Design inspiration and references, right where you build. Ask your agent what's 
 
 When you build a landing page or a section (hero, features, pricing, testimonials, CTA, footer), Vibrant suggests designs that fit your product and style. You pick one per section, and the agent builds it from that design's DESIGN.md and build notes, in your own stack and with your own copy.
 
-Works in Claude (claude.ai, desktop, Cowork, Claude Code), ChatGPT and Codex, Cursor, Grok, and Google Antigravity.
+This branch packages Vibrant for Claude. For other clients, see the [main branch](https://github.com/aceternity/vibrant-plugin/tree/main).
 
 ## Use it
 
@@ -34,17 +34,10 @@ The agent takes layout, rhythm, type, color and motion ideas from references. It
 
 ## Data
 
-The plugin connects to the Vibrant MCP server at `https://vibrant.design/mcp` and signs in with your Vibrant account (OAuth). It sends your search terms, brief, section choices and board edits to Vibrant, and reads designs, boards and DESIGN.md files back. It does not read or upload your code. The plugin stores nothing itself. Privacy policy: https://vibrant.design/privacy · Terms: https://vibrant.design/terms · Support: https://vibrant.design/support
+[Privacy policy](https://vibrant.design/privacy)
 
-## Layout
+The plugin connects to the Vibrant MCP server at `https://vibrant.design/mcp` and signs in with your Vibrant account (OAuth). It sends your search terms, brief, section choices and board edits to Vibrant, and reads designs, boards and DESIGN.md files back. It does not read or upload your code. The plugin stores nothing itself.
 
-One folder serves every host:
-
-| File | Host |
-| --- | --- |
-| `.claude-plugin/plugin.json`, `.claude-plugin/marketplace.json`, `.mcp.json` | Claude, Grok Build |
-| `plugin.json`, `mcp.json` (Agent Plugins standard) | ChatGPT and Codex, Cursor |
-| `.antigravity-plugin/plugin.json`, `mcp_config.json`, `rules/` | Google Antigravity |
-| `skills/` | Shared by all hosts |
+[Terms](https://vibrant.design/terms) · [Support](https://vibrant.design/support)
 
 Without the plugin, any MCP client can connect to `https://vibrant.design/mcp` directly. Setup for each client is at https://vibrant.design/dashboard/agents.
